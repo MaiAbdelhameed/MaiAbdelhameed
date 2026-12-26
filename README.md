@@ -1,12 +1,12 @@
 ### Mai Abdelhameed
-**Full Stack Software Engineer** · **MSc Informatics @ Nile University**
+**Software Engineer** · **MSc Informatics @ Nile University**
 
 #### Work
-- **Backend:** Features for an enterprise ERP: Java 21, Spring Boot 3, REST, CQRS, JPA/Hibernate, Liquibase, PostgreSQL; tested with Cucumber BDD, JUnit and Mockito
-- **Frontend:** Angular 21, NgRx, RxJS; paginated dropdowns for large data sets, Kendo UI → PrimeNG migration, Storybook docs for shared components
-- **AI in engineering:** Claude Code and agentic workflows: coding guidelines, Playwright PR-testing skills, spec-driven development
+- **Backend:** enterprise web applications with Java, Spring Boot, REST APIs, CQRS, JPA/Hibernate and PostgreSQL; tested with Cucumber BDD, JUnit and Mockito
+- **Frontend:** Angular, NgRx and RxJS; reusable UI components, performance for large data sets, UI library migrations
+- **AI in engineering:** AI-assisted and agentic development workflows, coding guidelines, automated PR testing with Playwright
 
-Company work is in private repositories; this profile holds personal and university projects.
+Professional work is in private repositories; this profile holds personal and university projects.
 
 #### Projects
 | Project | Description | Stack |
